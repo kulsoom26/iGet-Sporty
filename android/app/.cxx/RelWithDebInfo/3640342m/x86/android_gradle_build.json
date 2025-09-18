@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/Users/asfandali/development/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/asfandali/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/asfandali/Downloads/Old/Projects/iGetSporty-App/android/app/.cxx/RelWithDebInfo/3640342m/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/asfandali/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/asfandali/Downloads/Old/Projects/iGetSporty-App/android/app/.cxx/RelWithDebInfo/3640342m/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/asfandali/Library/Android/sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/asfandali/Library/Android/sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}

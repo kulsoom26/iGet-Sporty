@@ -1,0 +1,77 @@
+import 'package:get/get.dart';
+import 'package:sporty_app/screens/Player/booking_history/controller/booking_history_controller.dart';
+import 'package:sporty_app/screens/Player/chat/controller/chat_controller.dart';
+import 'package:sporty_app/screens/Player/community_home/controller/community_home_controller.dart';
+import 'package:sporty_app/screens/Player/create_game/controller/create_game_controller.dart';
+import 'package:sporty_app/screens/Player/create_group/controller/create_group_controller.dart';
+import 'package:sporty_app/screens/Player/cricket/controller/cricket_controller.dart';
+import 'package:sporty_app/screens/Player/enable_location/controller/enable_location_controller.dart';
+import 'package:sporty_app/screens/Player/favorites/controller/favorite_controller.dart';
+import 'package:sporty_app/screens/Player/football/controller/football_controller.dart';
+import 'package:sporty_app/screens/Player/groups/controller/all_groups_controller.dart';
+import 'package:sporty_app/screens/Player/groups/controller/group_chat_controller.dart';
+import 'package:sporty_app/screens/Player/home/controller/player_home_controller.dart';
+import 'package:sporty_app/screens/Player/map/controller/map_controller.dart';
+import 'package:sporty_app/screens/Player/my_sporties/controller/sporties_controller.dart';
+import 'package:sporty_app/screens/Player/payment/controller/card_controller.dart';
+import 'package:sporty_app/screens/Player/play/controller/play_controller.dart';
+import 'package:sporty_app/screens/Player/player_notification/controller/player_notifcation_controller.dart';
+import 'package:sporty_app/screens/Player/player_profile/controller/player_profile_controller.dart';
+import 'package:sporty_app/screens/Player/post_detail/controller/post_detail_controller.dart';
+import 'package:sporty_app/screens/Player/ratings_and_review/controller/rating_controller.dart';
+import 'package:sporty_app/screens/Player/story_and_post/controller/post_creation_controller.dart';
+import 'package:sporty_app/screens/Player/story_and_post/controller/story_creation_controller.dart';
+import 'package:sporty_app/screens/Player/venue/controller/venue_controller.dart';
+import 'package:sporty_app/screens/Player/venue_booking/controller/venue_booking_controller.dart';
+import 'package:sporty_app/screens/auth_screens/controller/auth_controller.dart';
+import 'package:sporty_app/screens/auth_screens/controller/forgot_password_controller.dart';
+import 'package:sporty_app/screens/auth_screens/controller/phone_verfication_controller.dart';
+import 'package:sporty_app/screens/starting_screens/controller/on_boarding_controller.dart';
+import 'package:sporty_app/screens/venue_owner/booking_offer/controller/booking_offer_controller.dart';
+import 'package:sporty_app/screens/venue_owner/profile/controller/venue_owner_profile_controller.dart';
+import 'package:sporty_app/screens/venue_owner/venue_owner_home/controller/venue_owner_home_controller.dart';
+import 'package:sporty_app/screens/venue_owner/venue_owner_notifications/controller/venue_owner_notifcation_controller.dart';
+import 'package:sporty_app/screens/venue_owner/venues/controller/add_venue_controller.dart';
+import 'package:sporty_app/screens/venue_owner/venues/controller/all_venues_controller.dart';
+import 'package:sporty_app/screens/venue_owner/venues/controller/edit_venue_controller.dart';
+
+class ScreenBindings extends Bindings {
+  @override
+  void dependencies() {
+    Get.lazyPut(() => AuthController());
+    Get.lazyPut(() => PhoneVerificationController());
+    Get.lazyPut(() => OnboardingController());
+    Get.lazyPut(() => PlayerProfileController());
+    Get.lazyPut(() => PlayerHomeController());
+    Get.lazyPut(() => EnableLocationController());
+    Get.lazyPut(() => PlayerNotifcationController());
+    Get.lazyPut(() => MapController());
+    Get.lazyPut(() => VenuesController());
+    Get.lazyPut(() => FavoriteController());
+    Get.lazyPut(() => BookingHistoryController());
+    Get.lazyPut(() => VenueBookingController());
+    Get.lazyPut(() => CommunityHomeController());
+    Get.lazyPut(() => CreateGroupController());
+    Get.lazyPut(() => PostController());
+    Get.lazyPut(() => StoryCreationController());
+    Get.lazyPut(() => PostDetailController());
+    Get.lazyPut(() => AllGroupsController());
+    Get.lazyPut(() => GroupChatController());
+    Get.lazyPut(() => SportiesController());
+    Get.lazyPut(() => ReviewController());
+    Get.lazyPut(() => PlayController());
+    Get.lazyPut(() => ChatController());
+    Get.lazyPut(() => CreateGameController());
+    Get.lazyPut(() => CardController());
+    Get.lazyPut(() => CricketController());
+    Get.lazyPut(() => VenueOwnerProfileController());
+    Get.lazyPut(() => VenueOwnerHomeController());
+    Get.lazyPut(() => AllVenuesController());
+    Get.lazyPut(() => AddVenueController());
+    Get.lazyPut(() => EditVenueController());
+    Get.lazyPut(() => BookingOfferController());
+    Get.lazyPut(() => VenueOwnerNotifcationController());
+    Get.lazyPut(() => FootballController());
+    Get.lazyPut(() => ForgotPasswordController());
+  }
+}

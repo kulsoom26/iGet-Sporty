@@ -1,0 +1,56 @@
+class Url {
+  static const String base = 'http://16.16.71.167:8001/';
+
+  static const String sendOtp = 'auth/forgotPassword/sendOTP';
+  static const String verifyEmail = 'auth/forgotPassword/VerifyEmail';
+  static const String signUp = 'auth/signup';
+  static const String login = 'auth/signin';
+  static const String forgotPassword = 'auth/createPassword';
+  static const String updatePlayerProfile = 'player/profile/updateProfile';
+  static const String updateOwnerProfile = 'owner/profile/updateProfile';
+  static const String viewOwnerProfile = 'Owner/profile/ViewProfile';
+  static const String viewPlayerProfile = 'player/profile/ViewProfile';
+  static const String addVenue = 'Owner/venue/createVenue';
+  static const String editVenue = 'Owner/venue/updateVenue';
+  static const String deleteVenue = 'Owner/venue/deleteVenue';
+  static const String viewAllVenues = 'Owner/venue/viewallvenues';
+  static const String getAllRequests = 'Owner/venue/getRequest';
+
+  static const String addPost = 'player/posts';
+  static const String allPosts = 'player/allposts';
+  static const String getSpecificPost = 'player/posts';
+  static const String updatePost = 'player/posts';
+  static const String toggleLikeOnComment = 'player/posts/comment';
+  static const String addStory = 'player/story/postStory';
+  static const String viewAllStories = 'player/story/getStories';
+  static const String viewAllGames = 'player/booking/viewAllGames';
+  static const String createGroup = 'player/chat/createGroup';
+  static const String viewMyGroups = 'player/chat/myGroups';
+  static const String leaveGroup = 'player/chat/leaveGroup';
+  static const String deleteGroup = 'player/chat/deleteGroup';
+  static const String sendMessage = 'player/chat/addChat';
+  static const String viewChats = 'player/chat/viewChats';
+  static const String viewAllVenuesPlayer = 'player/venue/viewAllVenues';
+  static const String saveVenue = 'player/venue/saveVenue';
+  static const String getSavedVenue = 'player/venue/getSavedVenues';
+  static const String getBookingHistory = 'player/booking/viewBooking';
+  static const String createRequest = 'player/venue/createRequest';
+  static const String viewAlreadyBookedDates = 'player/venue/bookingDates';
+  static const String viewBookings = 'player/booking/viewBooking';
+  static const String createGame = 'player/booking/createGame';
+  static const String viewGames = 'player/booking/viewGames';
+  static const String viewAllGamesPlayer = 'player/booking/viewAllGames';
+  static const String viewAllMatch = 'player/booking/viewAllMatch';
+  static const String joinGame = 'player/booking/joinGame';
+  static const String lineUpCricket = 'player/match/lineUpCricket';
+  static const String getLineUpCricket = 'player/match/getLineUpCricket';
+  static const String startMatch = 'player/match/startmatch';
+  static const String startOver = 'player/match/over';
+  static const String updateBall = 'player/match/ball';
+  static const String lineUpFootball = 'player/match/lineUpFootball';
+  static const String getLineUpFootball = 'player/match/getLineUpFootball';
+  static const String startMatchFootball = 'player/match/startmatchFootball';
+  static const String endMatchFootball = 'player/match/endmatchFootball';
+  static const String addEventFootball = 'player/match/event';
+  static const String addReview = 'player/booking/addReview';
+}

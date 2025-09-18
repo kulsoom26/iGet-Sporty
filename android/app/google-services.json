@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788193109658",
+    "project_id": "igetsporty-backend-5393d",
+    "storage_bucket": "igetsporty-backend-5393d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788193109658:android:017a446c3722904d9ca123",
+        "android_client_info": {
+          "package_name": "com.example.sporty_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhntf8hcrg5AfFIy1dL2hnUjL4_jDBqa0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

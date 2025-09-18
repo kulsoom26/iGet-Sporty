@@ -1,0 +1,2 @@
+C:/Users/USER/Desktop/Image resizing/kulsoom/iGetSporty-App/android/app/.cxx/RelWithDebInfo/5n2y12t3/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/USER/Desktop/Image resizing/kulsoom/iGetSporty-App/android/app/.cxx/RelWithDebInfo/5n2y12t3/x86_64/CMakeFiles/rebuild_cache.dir
